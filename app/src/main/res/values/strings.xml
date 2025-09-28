@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceTagger</string>
+    <string name="no_faces_found_title">Nothing to Show Yet</string>
+    <string name="no_faces_found_description">We scanned your photos but couldn\'t find any with faces. Try taking some new pictures or tap below to scan again.</string>
+    <string name="scan_again">Scan Again</string>
+    <string name="tag_this_face">Tag this person</string>
+    <string name="tagged_face">Face tagged</string>
+    <string name="enter_name">Tag name</string>
+    <string name="save_tag">Save tag</string>
+    <string name="no_faces_found">No faces found</string>
+    <string name="no_faces_description">You don\'t have photos which has faces. Requesting to take photos and try to scan after.</string>
+</resources>
